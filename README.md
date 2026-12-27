@@ -70,7 +70,8 @@ Directivity (dB) = P3-P4
 
 ## Observation
 
-*(Include your own calculation relevant to the experiment.)*
+<img width="420" height="627" alt="image" src="https://github.com/user-attachments/assets/d11b448b-a5bd-47ab-8278-ab2d177e0bcb" />
+
 
 
 ## Precautions
